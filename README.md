@@ -7,6 +7,6 @@ Daily closing prices for FX, equity indices, rates, commodities and crypto, kept
 - `data/latest.md`: one table of the latest close with 1/5/20-day change and position in the 52-week range.
 - `data/status.json`: which symbols were fetched in the last run.
 
-Runs every day at 06:47 JST from GitHub Actions (`.github/workflows/fetch.yml`). To add a market, add a line to `SYMBOLS` in the script.
+Runs four times overnight (00:13–06:13 JST) from GitHub Actions (`.github/workflows/fetch.yml`). To add a market, add a line to `SYMBOLS` in the script.
 
 The data is for personal study and demo-account verification only. It is not investment advice.
