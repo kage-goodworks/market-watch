@@ -6,6 +6,8 @@ Daily closing prices for FX, equity indices, rates, commodities and crypto, kept
 - `data/daily/<NAME>.csv`: one file per market (`date,open,high,low,close,volume`).
 - `data/latest.md`: one table of the latest close with 1/5/20-day change and position in the 52-week range.
 - `data/status.json`: which symbols were fetched in the last run.
+- `data/predictions.csv`: ledger of YouTube commentators' predictions, one per row. Claude appends rows; nothing is deleted.
+- `scripts/judge_predictions.py`: settles numeric and direction predictions against the daily highs, lows and closes, then writes `data/judged_recent.md`, `data/open_predictions.md` and `data/channel_stats.md`. Word-only views stay open for Claude to judge.
 
 Runs three times each morning (06:13, 07:13, 08:13 JST) from GitHub Actions (`.github/workflows/fetch.yml`). To add a market, add a line to `SYMBOLS` in the script.
 
