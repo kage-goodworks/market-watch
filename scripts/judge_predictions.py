@@ -11,7 +11,9 @@ Only numeric or direction predictions on a known market are judged here.
 Rows with market "OTHER" or direction "none" stay open for Claude to judge
 (needs_claude=1). Nothing is ever deleted.
 
-Rules (evaluated on bars after the prediction date, up to and including the deadline):
+`made_date` is the first day the prediction applies: for a video published in the evening or on a holiday, the next trading day.
+
+Rules (evaluated on bars from the prediction date up to and including the deadline):
   up    + target : hit when a high reaches target; miss if stop is touched first
   down  + target : hit when a low reaches target;  miss if stop is touched first
   range          : miss on the first close outside [range_low, range_high];
@@ -97,8 +99,10 @@ def judge(r: dict, today: date) -> tuple[str, str, str] | None:
         return None
     if pd.isna(deadline):
         deadline = made + pd.Timedelta(days=7)
-    window = df[(df.index > made) & (df.index <= deadline)]
-    base = df[df.index <= made]
+    # Videos are usually published in the Japanese morning, so the bar dated on
+    # the prediction day is the first one the prediction can be checked against.
+    window = df[(df.index >= made) & (df.index <= deadline)]
+    base = df[df.index < made]
     base_close = float(base["close"].iloc[-1]) if len(base) else None
     deadline_passed = pd.Timestamp(today) > deadline
     tgt, stp = num(r["target"]), num(r["stop"])
