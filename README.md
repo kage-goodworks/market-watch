@@ -9,6 +9,6 @@ Daily closing prices for FX, equity indices, rates, commodities and crypto, kept
 - `data/predictions.csv`: ledger of YouTube commentators' predictions, one per row. Claude appends rows; nothing is deleted.
 - `scripts/judge_predictions.py`: settles numeric and direction predictions against the daily highs, lows and closes, then writes `data/judged_recent.md`, `data/open_predictions.md` and `data/channel_stats.md`. Word-only views stay open for Claude to judge.
 
-Runs three times each morning (06:13, 07:13, 08:13 JST) from GitHub Actions (`.github/workflows/fetch.yml`). To add a market, add a line to `SYMBOLS` in the script.
+Runs each morning at 06:13, 07:13 and 08:13 JST, with backups at 10:13 and 13:13 JST, from GitHub Actions (`.github/workflows/fetch.yml`). To add a market, add a line to `SYMBOLS` in the script.
 
 The data is for personal study and demo-account verification only. It is not investment advice.
