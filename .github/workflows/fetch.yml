@@ -3,9 +3,10 @@ name: fetch-prices
 on:
   schedule:
     # US markets close at 06:00 JST. GitHub often starts scheduled runs
-    # hours late, so ask three times after the close (06:13, 07:13, 08:13 JST).
+    # hours late or skips them, so ask after the close at 06:13, 07:13,
+    # 08:13 JST and again at 10:13 and 13:13 JST as a backup.
     # Unchanged data makes no commit.
-    - cron: "13 21,22,23 * * *"
+    - cron: "13 21,22,23,1,4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
