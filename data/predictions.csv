@@ -50,3 +50,13 @@ mig-048,2026-12-01,gemini,FXEmpire,,DXY,up,106,,,,2026-12-31,fundamental,ドル�
 mig-049,2026-12-01,gemini,FXEmpire,,GOLD,down,,,,,2026-12-31,fundamental,金は下落,open,,,,,
 mig-050,2026-12-01,gemini,FXEmpire,,SILVER,down,,,,,2026-12-31,fundamental,銀は下落,open,,,,,
 mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"様子見、S&P500 7,504（月間下落率1%回避ライン）",open,,,,,1
+20261203-01,2026-12-03,gemini,外為どっとコム,http://www.youtube.com/watch?v=vmJXTwazBQM,USDJPY,up,161.5,,,,2026-12-10,technical,ドル円は160.00〜40円の抵抗を突破し上値追い、目標161.50・162・163円（今週の介入は見送り観測）,open,,,,,
+20261203-02,2026-12-03,gemini,ガチプロFX竹内,http://www.youtube.com/watch?v=ABrjwRBXZNI,USDJPY,up,,,,,2026-12-10,fundamental,米JOLTS上振れで利上げ織り込み、ドル円は続伸しやすい（160.19〜160.39円がサポート）,open,,,,,
+20261203-03,2026-12-03,gemini,JFX,http://www.youtube.com/watch?v=aNDTQTkMJSo,USDJPY,up,161.15,160.2,,,2026-12-04,technical,ドル円160.50円買い、利食い161.15、損切り160.20,open,,,,,
+20261203-04,2026-12-03,gemini,JFX,http://www.youtube.com/watch?v=aNDTQTkMJSo,EURUSD,down,1.085,1.0915,,,2026-12-04,technical,ユーロドル1.0885戻り売り、利食い1.0850、損切り1.0915,open,,,,,
+20261203-05,2026-12-03,gemini,日経CNBC,http://www.youtube.com/watch?v=iApmruou6UA,N225,none,,,,,2026-12-10,fundamental,日経は11月下旬の急落分を埋め戻り一巡、金利・原油・円安で上値の重さを警戒,open,,,,,
+20261203-06,2026-12-03,gemini,朝倉慶のASK1,http://www.youtube.com/watch?v=VthmzZVIbuo,N225,up,,,,,2026-12-10,flow,"株高・円安・金利高が継続、配当再投資など需給改善で年末高（61,000円台回復を想定）",open,,,,,
+20261203-07,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,SPX,up,7500,,,,2026-12-31,technical,"S&P500は年末ターゲット7,500〜7,600に向け短期強気",open,,,,,
+20261203-08,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,NDX,up,25000,,,,2026-12-31,technical,"ナスダックはギャップ埋めで25,000〜26,000が目標",open,,,,,
+20261203-09,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,GOLD,none,,,,,2026-12-31,technical,"金は3,700ドル突破なら4,000ドル視野（条件つき）",open,,,,,
+20261203-10,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,SILVER,none,,,,,2026-12-31,technical,銀は44.50ドルの終値突破なら年末50ドル目標（条件つき）,open,,,,,
