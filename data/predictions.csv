@@ -43,7 +43,7 @@ mig-041,2026-11-29,gemini,Ron Walker,,OTHER,down,,,,,2026-12-06,technical,"ナ�
 mig-042,2026-12-01,gemini,MONEY SQUARE,,N225,down,48000,,,,2027-03-31,fundamental,"日経平均・ドル円とも長期的に下落警戒、日経の調整目安48,000円前後",open,,,,,
 mig-043,2026-12-01,gemini,日経CNBC,,N225,up,,,,,2026-12-31,flow,"短期は上昇（年末ラリー余地）、70,000円回復は難しい",open,,,,,
 mig-044,2026-12-01,gemini,トウシル,,N225,range,,,50000,62000,2026-12-31,technical,"日経 上値62,000円、下値55,000〜50,000円、強気の罠に警戒",open,,,,,
-mig-045,2026-12-01,gemini,50代独身無職おっさん,,N225,up,62000,59300,,,2026-12-14,technical,"日経62,000〜63,000円（最大63,800円）、59,300円割れで目線切替",open,,,,,
+mig-045,2026-12-01,gemini,50代独身無職おっさん,,N225,up,62000,59300,,,2026-12-14,technical,"日経62,000〜63,000円（最大63,800円）、59,300円割れで目線切替",hit,2026-12-04,"目標62,000.00に届いた（高値62,157.84・安値59,748.54）",script,,
 mig-046,2026-12-01,gemini,米株マーケットch,,OTHER,none,,,,,2026-12-07,news,米半導体は様子見（イベント通過待ち）,open,,,,,1
 mig-047,2026-12-01,gemini,浜下学泰,,N225,down,,,,,2026-12-08,flow,12/1以降は月末買いの剥落で反落リスク,open,,,,,
 mig-048,2026-12-01,gemini,FXEmpire,,DXY,up,106,,,,2026-12-31,fundamental,ドル高継続、ドル指数上値106、ドル円160を注視,open,,,,,
@@ -61,7 +61,7 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261203-09,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,GOLD,none,,,,,2026-12-31,technical,"金は3,700ドル突破なら4,000ドル視野（条件つき）",open,,,,,1
 20261203-10,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,SILVER,none,,,,,2026-12-31,technical,銀は44.50ドルの終値突破なら年末50ドル目標（条件つき）,open,,,,,1
 20261204-01,2026-12-04,gemini,MONEY SQUARE,http://www.youtube.com/watch?v=EtiKLZWCvEY,USDJPY,range,,,157.5,162,2026-12-11,fundamental,ドル円コアレンジ157.50〜162.00円、160円維持なら162円超え視野（日米金利差拡大）,open,,,,,
-20261204-02,2026-12-04,gemini,日経CNBC,http://www.youtube.com/watch?v=jL43Yu_K0j4,N225,up,62000,,,,2026-12-11,news,"日経は6日続伸で強気継続、AI警戒後退で62,000円台の早期回復に注目",open,,,,,
+20261204-02,2026-12-04,gemini,日経CNBC,http://www.youtube.com/watch?v=jL43Yu_K0j4,N225,up,62000,,,,2026-12-11,news,"日経は6日続伸で強気継続、AI警戒後退で62,000円台の早期回復に注目",hit,2026-12-04,"目標62,000.00に届いた（高値62,157.84・安値59,748.54）",script,,
 20261204-03,2026-12-04,gemini,Verified Investing,http://www.youtube.com/watch?v=M3BDJel9sCw,GOLD,range,,,0,3900,2026-12-11,technical,"金は強気だが上値抵抗3,875〜3,900ドル",open,,,,,
 20261204-04,2026-12-04,gemini,Verified Investing,http://www.youtube.com/watch?v=M3BDJel9sCw,BTC,none,,,,,2026-12-11,technical,"BTCは終値55,000ドル回復で下ヒゲ維持、割れれば50,000ドル付近が下値メド（条件つき）",open,,,,,1
 20261204-05,2026-12-04,gemini,Eightcap Global,http://www.youtube.com/watch?v=-yLaiI6KeKA,DXY,up,,,,,2026-12-11,fundamental,米10年債5.08%でドル指数は高値更新、米ドル強気,open,,,,,
