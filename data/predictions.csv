@@ -80,3 +80,5 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261208-01,2026-12-08,gemini,JFX,http://www.youtube.com/watch?v=qncMngo0oYw,USDJPY,up,160.95,160.1,,,2026-12-15,fundamental,ドル円は160円台中心の押し目買い、160.40円買い・利確160.95円・損切り160.10円（焦点はドットチャートと米CPI）,open,,,,,
 20261208-02,2026-12-08,gemini,外為どっとコム,http://www.youtube.com/watch?v=EJz9MIXDYL8,USDJPY,range,,,160.5,162,2026-12-09,technical,FOMC前の様子見でドル円は下堅く上値重い、160.50〜60円で買い拾い・160.50円割れで撤退、161円台は重い,miss,2026-12-08,終値160.41がレンジ160.50〜162.00の外に出た,script,,
 20261208-03,2026-12-08,gemini,トウシル,http://www.youtube.com/watch?v=7j61m2XB70o,N225,range,,,60000,65000,2026-12-15,technical,"日経は年末株高への正念場、想定レンジ60,000〜65,000円、75日線・半値戻し63,617円を試せるかが焦点",open,,,,,
+20261209-01,2026-12-08,gemini,JFX,http://www.youtube.com/watch?v=oOyw0-eG35U,USDJPY,down,160.05,160.75,,,2026-12-09,flow,ドル円は160.45〜50円で戻り売り、利食い160.05〜159.95円・損切り160.75円（161円台にドルコールが並び上値重い）,open,,,,,
+20261209-02,2026-12-09,gemini,外為どっとコム,http://www.youtube.com/watch?v=xsajuRn8KFY,USDJPY,range,,,160,161,2026-12-10,flow,FOMC前の様子見でドル円は160.00〜161.00円のレンジ、下は買い指値・上は売り指値と介入警戒,open,,,,,
