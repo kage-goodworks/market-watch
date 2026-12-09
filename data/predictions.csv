@@ -82,3 +82,8 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261208-03,2026-12-08,gemini,トウシル,http://www.youtube.com/watch?v=7j61m2XB70o,N225,range,,,60000,65000,2026-12-15,technical,"日経は年末株高への正念場、想定レンジ60,000〜65,000円、75日線・半値戻し63,617円を試せるかが焦点",miss,2026-12-09,"終値59,307.54がレンジ60,000.00〜65,000.00の外に出た",script,,
 20261209-01,2026-12-08,gemini,JFX,http://www.youtube.com/watch?v=oOyw0-eG35U,USDJPY,down,160.05,160.75,,,2026-12-09,flow,ドル円は160.45〜50円で戻り売り、利食い160.05〜159.95円・損切り160.75円（161円台にドルコールが並び上値重い）,miss,2026-12-08,損切り160.75に先に届いた,script,,
 20261209-02,2026-12-09,gemini,外為どっとコム,http://www.youtube.com/watch?v=xsajuRn8KFY,USDJPY,range,,,160,161,2026-12-10,flow,FOMC前の様子見でドル円は160.00〜161.00円のレンジ、下は買い指値・上は売り指値と介入警戒,miss,2026-12-09,終値161.03がレンジ160.00〜161.00の外に出た,script,,
+20261210-01,2026-12-09,gemini,Verified Investing,https://www.youtube.com/watch?v=Gm1z-qt_ojU,US10Y,range,,,4.5,5.37,2026-12-10,technical,米10年債利回りはウェッジで煮詰まり、FOMC・CPIで上放れなら5.37%、下抜けなら4.5%方向,open,,,,,
+20261210-02,2026-12-09,gemini,Verified Investing,https://www.youtube.com/watch?v=Gm1z-qt_ojU,BTC,up,56000,,,,2026-12-16,technical,"BTCは4時間足でブルフラッグ、50,000付近の抵抗を上抜ければ56,000〜58,000ドルへ上昇余地",open,,,,,
+20261210-03,2026-12-09,gemini,Verified Investing,https://www.youtube.com/watch?v=XvxmQFa5AK0,WTI,down,75,,,,2026-12-16,technical,原油はフィボ0.5戻しで反落、次は直近安値74・心理的節目75ドル付近の支持帯へ,open,,,,,
+20261210-04,2026-12-09,gemini,Verified Investing,https://www.youtube.com/watch?v=XvxmQFa5AK0,GOLD,range,,,0,3950,2026-12-16,technical,"金は8月・11月高値のトレンドラインと6月安値が交わる3,950ドルが強い上値抵抗",open,,,,,
+20261210-05,2026-12-09,gemini,トウシル,https://www.youtube.com/watch?v=DqtnowJ5thE,N225,range,,,58000,63000,2026-12-31,flow,"日経は信用買い残縮小で需給整理が進展、58,000〜60,000円は乱高下、63,000円上抜けで戻り強まる",open,,,,,
