@@ -28,7 +28,7 @@ mig-026,2026-11-27,gemini,TheStreet,,SPX,up,8000,,,,2026-12-31,fundamental,"S&P5
 mig-027,2026-11-27,gemini,トトのゴールド,,GOLD,down,3450,,,,2026-12-31,technical,"金3,400ドル台（移行：持ち越しメモから。予想日は持ち越し時点）",open,,,,,
 mig-028,2026-11-28,gemini,ちりつも,,USDJPY,up,,,,,2026-12-05,technical,ドル円は1時間足の高値上抜けで上昇加速（移行：持ち越しメモから。予想日は持ち越し時点）,hit,2026-12-05,予想時159.28→期限160.93（+1.04%）,script,,
 mig-029,2026-11-28,gemini,ドル円 AIに聞いてみた,,USDJPY,range,,,158,161.5,2026-12-05,technical,ドル円158円台〜161円台前半、押し目買い159.20〜159.40・損切り158.85／戻り売り160.00〜160.20・損切り160.50（移行：持ち越しメモから。予想日は持ち越し時点）,hit,2026-12-05,期限まで終値がレンジ158.00〜161.50の中にあった,script,,
-mig-030,2026-11-28,gemini,日経オプション取引〜,,N225,range,,,45000,999999,2026-12-11,flow,"日経平均は小康、12月限プット45,000円売り（移行：持ち越しメモから。予想日は持ち越し時点）",open,,,,,
+mig-030,2026-11-28,gemini,日経オプション取引〜,,N225,range,,,45000,999999,2026-12-11,flow,"日経平均は小康、12月限プット45,000円売り（移行：持ち越しメモから。予想日は持ち越し時点）",hit,2026-12-11,"期限まで終値がレンジ45,000.00〜999,999.00の中にあった",script,,
 mig-031,2026-11-28,gemini,お金ふやそ,,OTHER,none,,,,,2026-12-05,flow,S&P500は五分五分（1%超上昇の5営業日後に上昇は56%）（移行：持ち越しメモから。予想日は持ち越し時点）,open,,,,,1
 mig-032,2026-11-28,gemini,dummy finance,,SPX,down,,,,,2026-12-31,fundamental,S&P500・ナスダックは再下落、ピークから約20%下落のリスク（移行：持ち越しメモから。予想日は持ち越し時点）,open,,,,,
 mig-033,2026-11-28,gemini,Mott Capital,,SPX,range,,,0,7350,2026-12-05,flow,"S&P500 上値抵抗7,300〜7,350（Max Pain 7,400・プットウォール7,250）、NVIDIA上値165（移行：持ち越しメモから。予想日は持ち越し時点）",miss,2026-12-01,"終値7,404.20がレンジ0.0000〜7,350.00の外に出た",script,,
@@ -60,11 +60,11 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261203-08,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,NDX,up,25000,,,,2026-12-31,technical,"ナスダックはギャップ埋めで25,000〜26,000が目標",open,,,,,
 20261203-09,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,GOLD,none,,,,,2026-12-31,technical,"金は3,700ドル突破なら4,000ドル視野（条件つき）",open,,,,,1
 20261203-10,2026-12-03,gemini,Verified Investing,http://www.youtube.com/watch?v=IJ1tmGN6dm0,SILVER,none,,,,,2026-12-31,technical,銀は44.50ドルの終値突破なら年末50ドル目標（条件つき）,open,,,,,1
-20261204-01,2026-12-04,gemini,MONEY SQUARE,http://www.youtube.com/watch?v=EtiKLZWCvEY,USDJPY,range,,,157.5,162,2026-12-11,fundamental,ドル円コアレンジ157.50〜162.00円、160円維持なら162円超え視野（日米金利差拡大）,open,,,,,
+20261204-01,2026-12-04,gemini,MONEY SQUARE,http://www.youtube.com/watch?v=EtiKLZWCvEY,USDJPY,range,,,157.5,162,2026-12-11,fundamental,ドル円コアレンジ157.50〜162.00円、160円維持なら162円超え視野（日米金利差拡大）,hit,2026-12-11,期限まで終値がレンジ157.50〜162.00の中にあった,script,,
 20261204-02,2026-12-04,gemini,日経CNBC,http://www.youtube.com/watch?v=jL43Yu_K0j4,N225,up,62000,,,,2026-12-11,news,"日経は6日続伸で強気継続、AI警戒後退で62,000円台の早期回復に注目",hit,2026-12-04,"目標62,000.00に届いた（高値62,157.84・安値59,748.54）",script,,
-20261204-03,2026-12-04,gemini,Verified Investing,http://www.youtube.com/watch?v=M3BDJel9sCw,GOLD,range,,,0,3900,2026-12-11,technical,"金は強気だが上値抵抗3,875〜3,900ドル",open,,,,,
+20261204-03,2026-12-04,gemini,Verified Investing,http://www.youtube.com/watch?v=M3BDJel9sCw,GOLD,range,,,0,3900,2026-12-11,technical,"金は強気だが上値抵抗3,875〜3,900ドル",hit,2026-12-11,"期限まで終値がレンジ0.0000〜3,900.00の中にあった",script,,
 20261204-04,2026-12-04,gemini,Verified Investing,http://www.youtube.com/watch?v=M3BDJel9sCw,BTC,none,,,,,2026-12-11,technical,"BTCは終値55,000ドル回復で下ヒゲ維持、割れれば50,000ドル付近が下値メド（条件つき）",open,,,,,1
-20261204-05,2026-12-04,gemini,Eightcap Global,http://www.youtube.com/watch?v=-yLaiI6KeKA,DXY,up,,,,,2026-12-11,fundamental,米10年債5.08%でドル指数は高値更新、米ドル強気,open,,,,,
+20261204-05,2026-12-04,gemini,Eightcap Global,http://www.youtube.com/watch?v=-yLaiI6KeKA,DXY,up,,,,,2026-12-11,fundamental,米10年債5.08%でドル指数は高値更新、米ドル強気,hit,2026-12-11,予想時105.04→期限105.49（+0.43%）,script,,
 20261205-01,2026-12-07,gemini,外為どっとコム,http://www.youtube.com/watch?v=ToFreMbTf4s,USDJPY,up,,160.4,,,2026-12-14,fundamental,米雇用者数マイナスでもドル円は160円台維持で強気、160.40円割れで下値模索（161円台は介入警戒）,open,,,,,
 20261205-02,2026-12-07,gemini,JFX,http://www.youtube.com/watch?v=VsVvPR9-ao8,USDJPY,range,,,0,162,2026-12-07,technical,ドル円は押し目買い、上値抵抗160.75〜161.50円・介入警戒161.65〜162.00円,hit,2026-12-07,期限まで終値がレンジ0.0000〜162.00の中にあった,script,,
 20261205-03,2026-12-07,gemini,株投ハタ,http://www.youtube.com/watch?v=rkYRlbUAmqc,N225,range,,,59000,62523,2026-12-14,technical,"日経は上昇一服で慎重、下値目途59,000円・上値抵抗62,523円（200日線）、メジャーSQで波乱含み",miss,2026-12-11,"終値57,564.61がレンジ59,000.00〜62,523.00の外に出た",script,,
@@ -87,9 +87,9 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261210-03,2026-12-09,gemini,Verified Investing,https://www.youtube.com/watch?v=XvxmQFa5AK0,WTI,down,75,,,,2026-12-16,technical,原油はフィボ0.5戻しで反落、次は直近安値74・心理的節目75ドル付近の支持帯へ,open,,,,,
 20261210-04,2026-12-09,gemini,Verified Investing,https://www.youtube.com/watch?v=XvxmQFa5AK0,GOLD,range,,,0,3950,2026-12-16,technical,"金は8月・11月高値のトレンドラインと6月安値が交わる3,950ドルが強い上値抵抗",open,,,,,
 20261210-05,2026-12-09,gemini,トウシル,https://www.youtube.com/watch?v=DqtnowJ5thE,N225,range,,,58000,63000,2026-12-31,flow,"日経は信用買い残縮小で需給整理が進展、58,000〜60,000円は乱高下、63,000円上抜けで戻り強まる",miss,2026-12-11,"終値57,564.61がレンジ58,000.00〜63,000.00の外に出た",script,,
-20261212-01,2026-12-11,gemini,JFX,https://www.youtube.com/watch?v=yioKtv4CNrM,USDJPY,up,161.95,161.15,,,2026-12-14,technical,ドル円は押し目買い、161.45〜35円買い・利食い161.95円・損切り161.15円（162円接近で介入警戒）,open,,,,,
+20261212-01,2026-12-11,gemini,JFX,https://www.youtube.com/watch?v=yioKtv4CNrM,USDJPY,up,161.95,161.15,,,2026-12-14,technical,ドル円は押し目買い、161.45〜35円買い・利食い161.95円・損切り161.15円（162円接近で介入警戒）,miss,2026-12-11,損切り161.15に先に届いた,script,,
 20261212-02,2026-12-11,gemini,JFX,https://www.youtube.com/watch?v=yioKtv4CNrM,AUDJPY,down,104.7,105.6,,,2026-12-14,technical,豪ドル円は戻り売り、105.30〜40円売り・利食い104.75〜65円・損切り105.60円（株安でクロス円は上値重い）,open,,,,,
-20261212-03,2026-12-11,gemini,JFX,https://www.youtube.com/watch?v=yioKtv4CNrM,GBPJPY,down,208.4,209.25,,,2026-12-14,technical,ポンド円は戻り売り、208.95〜209.05円売り・利食い208.45〜35円・損切り209.25円,open,,,,,
+20261212-03,2026-12-11,gemini,JFX,https://www.youtube.com/watch?v=yioKtv4CNrM,GBPJPY,down,208.4,209.25,,,2026-12-14,technical,ポンド円は戻り売り、208.95〜209.05円売り・利食い208.45〜35円・損切り209.25円,hit,2026-12-11,目標208.40に届いた（高値209.09・安値208.18）,script,,
 20261212-04,2026-12-11,gemini,外為どっとコム,https://www.youtube.com/watch?v=Ikna2Oidync,USDJPY,up,,,,,2026-12-18,fundamental,米CPIで追加利上げ観測再燃、ドル円はドル高・円安地合い継続（161円台は介入警戒で上値重い）,open,,,,,
 20261212-05,2026-12-11,gemini,TAKA,https://www.youtube.com/watch?v=TZi_WfgUt2U,EURUSD,down,,,,,2026-12-18,technical,ドル指数が年初来高値更新でドル最強、ユーロドルなどドルストレートの戻り売り優位（ドル円は様子見）,open,,,,,
 20261212-06,2026-12-14,gemini,日経CNBC,https://www.youtube.com/watch?v=TWd7jOyWvFM,N225,down,,,,,2026-12-21,flow,"AI株安と米景気減速懸念で日経は58,000円割れ、年末は信用期日売り・節税売りが重荷",open,,,,,
