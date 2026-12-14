@@ -107,3 +107,13 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261214-09,2026-12-14,gemini,Xtreme Trader,https://www.youtube.com/watch?v=ULksX6IZVjE,GBPUSD,down,1.271,1.306,,,2026-12-21,technical,ポンドドルは週足支持割れ後のリテスト完了、1.297付近の抵抗から1.271の支持へ下落想定,open,,,,,
 20261214-10,2026-12-14,gemini,Xtreme Trader,https://www.youtube.com/watch?v=ULksX6IZVjE,USDCAD,up,1.45,,,,2026-12-21,technical,ドルカナダは1.429付近まで押した後、フィボ161.8%の1.450へ反発上昇を想定,open,,,,,
 20261214-11,2026-12-14,gemini,Xtreme Trader,https://www.youtube.com/watch?v=ULksX6IZVjE,BTC,none,,,,,2026-12-21,flow,"BTCは50,000ドル割れ後の恐怖と需給主導でテクニカルが効きにくい、52,000ドルの反応待ち（様子見）",open,,,,,1
+20261215-01,2026-12-15,gemini,外為どっとコム,https://www.youtube.com/watch?v=3ZU_-cLONV4,USDJPY,up,162,,,,2026-12-22,fundamental,介入余力の限界感と円売り材料でドル円はジリ高、162.00円突破なら前回高値164円手前が視野,open,,,,,
+20261215-02,2026-12-14,gemini,JFX,https://www.youtube.com/watch?v=jsn-Dndffn8,USDJPY,up,161.45,160.9,,,2026-12-15,flow,ドル円は押し目買い、161.10〜20円買い・利食い161.45〜50円・損切り160.90円（161.50〜162.00円にドルコール）,open,,,,,
+20261215-03,2026-12-14,gemini,JFX,https://www.youtube.com/watch?v=jsn-Dndffn8,AUDJPY,up,,104.8,,,2026-12-15,flow,豪ドル円は105.00〜10円で買い・損切り104.80円（IMMの円買い越し縮小で円ショートカバーのリスク後退）,open,,,,,
+20261215-04,2026-12-14,gemini,JFX,https://www.youtube.com/watch?v=jsn-Dndffn8,GBPJPY,down,208.2,209.05,,,2026-12-15,technical,ポンド円は208.75〜85円売り・利食い208.10〜20円・損切り209.05円,open,,,,,
+20261215-05,2026-12-15,gemini,ガチプロFX竹内,https://www.youtube.com/watch?v=dDu5cp-__ZY,USDJPY,up,,,,,2026-12-22,fundamental,FOMCのドット上方修正と米実質金利の上昇でドル高継続、米長短金利差は逆転寸前（水準の言及なし）,open,,,,,
+20261215-06,2026-12-15,gemini,MONEY SQUARE,https://www.youtube.com/watch?v=OQaQUBs9nWA,DXY,down,,,,,2026-12-22,fundamental,米債務が上限に接近、週足DXYは長期抵抗線とRSI過熱でドル高のピークアウトが近い（ドル円も戻り天井想定）,open,,,,,
+20261215-07,2026-12-15,gemini,ドル円 AIに聞いてみた,https://www.youtube.com/watch?v=a6k6FTdKiYg,USDJPY,range,,,161,162,2026-12-16,technical,ドル円は161.00円と161.70〜162.00円のオプション・介入警戒に挟まれ膠着、レンジ継続が最多（AI6つの多数決）,open,,,,,
+20261215-08,2026-12-15,gemini,トウシル,https://www.youtube.com/watch?v=E1iEEWMuCnY,N225,up,62000,,,,2026-12-22,technical,"日経はSQ値57,478円を割らず三番底の兆し、自律反発で200日線付近の62,000〜62,576円が上値目途",open,,,,,
+20261215-09,2026-12-15,gemini,Verified Investing,https://www.youtube.com/watch?v=rcetwkRoCSQ,SPX,up,7500,,,,2026-12-31,technical,"DXYが106.10〜15の抵抗で反落ならS&P500は年末反発、上値目途7,500付近（オラクル決算次第）",open,,,,,
+20261215-10,2026-12-15,gemini,James LNE,https://www.youtube.com/watch?v=LTJdb4MsZXA,AUDJPY,down,98,,,,2027-03-31,fundamental,日銀の利上げ継続とRBAのハト派化で豪ドル円は戻り売り、長期の下値ターゲット98.00付近,open,,,,,
