@@ -15,6 +15,9 @@ on:
       - ".github/workflows/fetch.yml"
       - "requirements.txt"
       - "data/predictions.csv"
+      # The home PC rewrites this file at 07:30 JST (Windows task
+      # MarketWatch-MorningKick), because scheduled runs come hours late.
+      - "kick/morning.txt"
 
 permissions:
   contents: write
