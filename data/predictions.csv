@@ -160,7 +160,7 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261223-03,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=u5M6qqgBTbQ,DXY,down,,106.5,,,2026-12-30,technical,ドル指数は長期トレンドライン抵抗をテスト中、106.50を上抜けて定着しない限り短期は下落優位,open,,,,,
 20261223-04,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=u5M6qqgBTbQ,GOLD,up,,,,,2026-12-30,technical,金は3650ドル割れで次は3540〜3550ドルが焦点だが、長い下ヒゲの安値を日足で割らない限り強気反転シグナル維持,open,,,,,
 20261223-05,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=u5M6qqgBTbQ,BTC,range,,,40000,51000,2026-12-30,technical,BTCはウェッジで値幅収縮、上抜けなら50〜51k・58〜60k、下抜けなら40〜41k・33〜35kへの大きな動きに警戒,open,,,,,
-20261223-06,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=c3F2uWmspk8,ETH,range,,,1340,1540,2026-12-30,technical,ETHは1340〜1540ドルのレンジ中央でもみ合い、上下のトレンドライン到達までトレードは見送り,open,,,,,
+20261223-06,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=c3F2uWmspk8,ETH,range,,,1340,1540,2026-12-30,technical,ETHは1340〜1540ドルのレンジ中央でもみ合い、上下のトレンドライン到達までトレードは見送り,miss,2026-12-24,"終値1,561.67がレンジ1,340.00〜1,540.00の外に出た",script,,
 20261223-07,2026-12-23,gemini,ヨネスケ【マネー研究人】,https://www.youtube.com/watch?v=reUci20_qrI,N225,range,,,60000,63000,2027-03-23,fundamental,日銀1.5%利上げ警戒と海外勢買い・PBR改革期待が交錯、基本シナリオ（確率55%）で6万〜6.3万円で底堅く推移,open,,,,,
 20261224-01,2026-12-24,gemini,Verified Investing,https://www.youtube.com/watch?v=tDNstvFXrpg,NDX,up,26000,,,,2027-01-08,technical,ナスダックは横ばい調整のブルフラッグ後に再上昇、24700付近から26000方向を目指す想定（短期〜1月初旬）,open,,,,,
 20261224-02,2026-12-24,gemini,Verified Investing,https://www.youtube.com/watch?v=tDNstvFXrpg,GOLD,down,3425,,,,2026-12-31,technical,金は弱い地合いが継続、3530ドルのサポートを割れば3425ドル付近の安値を再び試す展開を警戒,open,,,,,
