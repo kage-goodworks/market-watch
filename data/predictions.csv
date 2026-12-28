@@ -141,7 +141,7 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261219-04,2026-12-21,gemini,外為どっとコム,https://www.youtube.com/watch?v=6-iM92fgyGE,USDJPY,up,,,,,2026-12-31,fundamental,日銀1.5%利上げ後も1月利上げ織り込みほぼゼロ、ドル高・資本フローの戻りで年末まで円安方向が継続しやすい,open,,,,,
 20261219-05,2026-12-21,gemini,日経CNBC,https://www.youtube.com/watch?v=y3CeYgnUbsA,N225,none,,,,,2026-12-31,news,機関投資家の休暇入りで個人中心の相場、AI半導体は戻り売りが出やすくゲーム株などへ資金シフト（様子見）,open,,,,,1
 20261219-06,2026-12-21,gemini,Steve Miller,https://www.youtube.com/watch?v=DBdP4O83cqY,SPX,range,,,6870,7433,2027-02-28,technical,"弱気サイクル内の反発局面、1月半ばまで反発余地も2月以降の下落リスクに備え6,870〜7,433の幅広いレンジ想定",open,,,,,
-20261220-01,2026-12-21,gemini,米株マーケットch,https://www.youtube.com/watch?v=-E8a1ISxG3M,USDJPY,range,,,161,162,2026-12-31,fundamental,日銀1.5%利上げ後も日米金利差2.5%以上で円安基調は崩れず、ドル円は161〜162円で推移,open,,,,,
+20261220-01,2026-12-21,gemini,米株マーケットch,https://www.youtube.com/watch?v=-E8a1ISxG3M,USDJPY,range,,,161,162,2026-12-31,fundamental,日銀1.5%利上げ後も日米金利差2.5%以上で円安基調は崩れず、ドル円は161〜162円で推移,miss,2026-12-28,終値162.78がレンジ161.00〜162.00の外に出た,script,,
 20261220-02,2026-12-21,gemini,米株マーケットch,https://www.youtube.com/watch?v=-E8a1ISxG3M,GOLD,down,,,,,2026-12-28,fundamental,金利が高止まりする環境では利息のつかない金は不利になりやすく下落方向,open,,,,,
 20261220-03,2026-12-21,gemini,シマウマFX大学,https://www.youtube.com/watch?v=dlotXXdzb_I,N225,up,66000,,,,2026-12-28,technical,"日経は逆三尊形成で65,000〜66,000円までの戻りはあり得る（長期的には反落警戒）",open,,,,,
 20261220-04,2026-12-21,gemini,マーケット界隈,https://www.youtube.com/watch?v=5ufHecdOA2o,DXY,up,,105.8,,,2026-12-28,technical,ドル指数が105.8を上回る間はドル高目線を維持,open,,,,,
@@ -161,7 +161,7 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261223-04,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=u5M6qqgBTbQ,GOLD,up,,,,,2026-12-30,technical,金は3650ドル割れで次は3540〜3550ドルが焦点だが、長い下ヒゲの安値を日足で割らない限り強気反転シグナル維持,open,,,,,
 20261223-05,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=u5M6qqgBTbQ,BTC,range,,,40000,51000,2026-12-30,technical,BTCはウェッジで値幅収縮、上抜けなら50〜51k・58〜60k、下抜けなら40〜41k・33〜35kへの大きな動きに警戒,open,,,,,
 20261223-06,2026-12-23,gemini,Verified Investing,https://www.youtube.com/watch?v=c3F2uWmspk8,ETH,range,,,1340,1540,2026-12-30,technical,ETHは1340〜1540ドルのレンジ中央でもみ合い、上下のトレンドライン到達までトレードは見送り,miss,2026-12-24,"終値1,561.67がレンジ1,340.00〜1,540.00の外に出た",script,水準の読み違い,
-20261223-07,2026-12-23,gemini,ヨネスケ【マネー研究人】,https://www.youtube.com/watch?v=reUci20_qrI,N225,range,,,60000,63000,2027-03-23,fundamental,日銀1.5%利上げ警戒と海外勢買い・PBR改革期待が交錯、基本シナリオ（確率55%）で6万〜6.3万円で底堅く推移,open,,,,,
+20261223-07,2026-12-23,gemini,ヨネスケ【マネー研究人】,https://www.youtube.com/watch?v=reUci20_qrI,N225,range,,,60000,63000,2027-03-23,fundamental,日銀1.5%利上げ警戒と海外勢買い・PBR改革期待が交錯、基本シナリオ（確率55%）で6万〜6.3万円で底堅く推移,miss,2026-12-28,"終値59,947.27がレンジ60,000.00〜63,000.00の外に出た",script,,
 20261224-01,2026-12-24,gemini,Verified Investing,https://www.youtube.com/watch?v=tDNstvFXrpg,NDX,up,26000,,,,2027-01-08,technical,ナスダックは横ばい調整のブルフラッグ後に再上昇、24700付近から26000方向を目指す想定（短期〜1月初旬）,open,,,,,
 20261224-02,2026-12-24,gemini,Verified Investing,https://www.youtube.com/watch?v=tDNstvFXrpg,GOLD,down,3425,,,,2026-12-31,technical,金は弱い地合いが継続、3530ドルのサポートを割れば3425ドル付近の安値を再び試す展開を警戒,open,,,,,
 20261224-03,2026-12-24,gemini,Verified Investing,https://www.youtube.com/watch?v=tDNstvFXrpg,SILVER,down,38.5,,,,2026-12-31,technical,銀はサポート付近で下押し圧力、割り込めば38.50ドル付近までの再テストを想定,open,,,,,
