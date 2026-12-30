@@ -181,6 +181,6 @@ mig-051,2026-12-01,gemini,The Compound Point,,OTHER,none,,,,,2026-12-07,flow,"�
 20261230-01,2026-12-29,gemini,JFX,http://www.youtube.com/watch?v=rTR1N3UkQ8I,USDJPY,up,162.1,161.4,,,2026-12-30,technical,163円は介入警戒で重いが162円台前半は買い堅い、161.60〜70の押し目買いで162.10〜20を利食い目安（動画時点162.275・デイトレ）,hit,2026-12-29,目標162.10に届いた（高値162.71・安値162.68）,script,,
 20261230-02,2026-12-29,gemini,JFX,http://www.youtube.com/watch?v=rTR1N3UkQ8I,EURUSD,down,1.069,1.074,,,2026-12-30,technical,ユーロドルは1.0710〜20での戻り売り、目標1.0690〜80（デイトレ）,hit,2026-12-29,目標1.0690に届いた（高値1.0629・安値1.0629）,script,,
 20261230-03,2026-12-29,gemini,JFX,http://www.youtube.com/watch?v=rTR1N3UkQ8I,EURJPY,down,173.1,173.8,,,2026-12-30,technical,ユーロ円は173.50〜60での戻り売り、目標173.10〜00（デイトレ）,hit,2026-12-29,目標173.10に届いた（高値172.92・安値172.86）,script,,
-20261230-04,2026-12-29,gemini,JFX,http://www.youtube.com/watch?v=rTR1N3UkQ8I,GBPJPY,down,206.8,207.55,,,2026-12-30,technical,ポンド円は207.25〜35での戻り売り、目標206.80〜70（デイトレ）,open,,,,,
-20261230-05,2026-12-29,gemini,JFX,http://www.youtube.com/watch?v=rTR1N3UkQ8I,AUDJPY,down,105.2,105.9,,,2026-12-30,technical,豪ドル円は105.60〜70での戻り売り、目標105.20〜10（デイトレ）,open,,,,,
+20261230-04,2026-12-29,gemini,JFX,http://www.youtube.com/watch?v=rTR1N3UkQ8I,GBPJPY,down,206.8,207.55,,,2026-12-30,technical,ポンド円は207.25〜35での戻り売り、目標206.80〜70（デイトレ）,miss,2026-12-29,損切り207.55に先に届いた,script,,
+20261230-05,2026-12-29,gemini,JFX,http://www.youtube.com/watch?v=rTR1N3UkQ8I,AUDJPY,down,105.2,105.9,,,2026-12-30,technical,豪ドル円は105.60〜70での戻り売り、目標105.20〜10（デイトレ）,miss,2026-12-29,損切り105.90に先に届いた,script,,
 20261230-06,2026-12-29,gemini,Verified Investing,http://www.youtube.com/watch?v=_3_Mxdi1ClQ,SILVER,range,,,41,47,2027-01-05,technical,銀は41ドルのサポート維持が鍵、反発なら47ドルが抵抗（短期）,open,,,,,
